@@ -1,0 +1,16 @@
+#service config
+name:    web  
+port: 8080
+
+
+
+debug: yes
+env:
+  - key:   A
+    value: 1
+  - key: B
+    value: 2
+script: |
+  echo "keep:    this"   
+
+port: 9090
